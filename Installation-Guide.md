@@ -8,6 +8,11 @@ Please see how you can install the jshon tool. The alfresco shell tools project 
 Installation with ready-to-use packages
 
 On the downloads page a precompiled package of jshon for linux (Ubuntu .deb package) and for Mac OS X (just the executable) is available.
+Edit: From Ubuntu 14.x onwards jshon can be installed directly from the package manager!
+
+## Automatic Install in Ubuntu 14
+
+    sudo apt-get install jshon
 
 ## Manual installation
 
