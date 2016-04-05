@@ -40,5 +40,6 @@ If you get the error "library libjansson" not found you may need a ldconfig run.
 
 ## Install shell tools
 
-   mkdir -p /usr/local/share/alfresco-shell-tools
-   
+   cd /usr/local/share/
+   sudo git clone https://github.com/ecm4u/alfresco-shell-tools.git
+   sudo chmod +x /usr/local/share/alfresco-shell-tools/bin/*.sh
