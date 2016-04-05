@@ -51,3 +51,12 @@ If you get the error "library libjansson" not found you may need a ldconfig run.
 	export ALFTOOLS_PASSWORD='admin'
 	export ALFTOOLS_HOME=/usr/local/share/alfresco-shell-tools
 	export PATH=$PATH:$ALFTOOLS_HOME/bin
+
+## Deploy required Webscript
+
+You need to put the webscript from `alfresco-shell-tools/alfresco/templates/webscripts` to the Alfresco Repository.
+The easiest way would be to copy them using a file protocol. Once they're in place you can of course use shell-tools to update ;-)
+
+    sudo mkdir /mnt/alfresco
+    sudo mount -t cifs -o user=admin,port=1445 //localhost/alfresco /mnt/alfresco/
+    sudo cp -r /usr/local/share/alfresco-shell-tools/alfresco/templates/webscripts/ecm4u /mnt/alfresco/Data\ Dictionary/Web\ Scripts/de/
