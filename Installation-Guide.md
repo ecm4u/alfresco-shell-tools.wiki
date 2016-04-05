@@ -10,11 +10,13 @@ Installation with ready-to-use packages
 On the downloads page a precompiled package of jshon for linux (Ubuntu .deb package) and for Mac OS X (just the executable) is available.
 Edit: From Ubuntu 14.x onwards jshon can be installed directly from the package manager!
 
-## Automatic Install in Ubuntu 14
+## Install jshon
+
+### Automatic Install in Ubuntu 14
 
     sudo apt-get install jshon
 
-## Manual installation
+### Manual installation
 
 How to install this tool is described here in detail.
 
@@ -32,6 +34,11 @@ How to install this tool is described here in detail.
 	* do a 'make' which creates the jshon binary
 	* the jshon binary has to put on your path, e.g. /usr/local/bin or /usr/bin
 
-## Troubleshooting
+#### Troubleshooting
 
 If you get the error "library libjansson" not found you may need a ldconfig run. Maybe the environment variable `LD_LIBRARY_PATH=/usr/local/lib` has to be set, so that the jansson libary can be found while executing jshon
+
+## Install shell tools
+
+   mkdir -p /usr/local/share/alfresco-shell-tools
+   
