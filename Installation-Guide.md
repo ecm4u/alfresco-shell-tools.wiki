@@ -60,3 +60,5 @@ The easiest way would be to copy them using a file protocol. Once they're in pla
     sudo mkdir /mnt/alfresco
     sudo mount -t cifs -o user=admin,port=1445 //localhost/alfresco /mnt/alfresco/
     sudo cp -r /usr/local/share/alfresco-shell-tools/alfresco/templates/webscripts/ecm4u /mnt/alfresco/Data\ Dictionary/Web\ Scripts/de/
+
+Restart alfresco or refresh webscripts using "Refresch Webscripts" button on http://<hostname>/alfresco/service/index
